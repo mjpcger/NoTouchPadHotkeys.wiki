@@ -16,6 +16,8 @@ To build the program, use **VisualStudio**: Click on the project files and build
 
 After the binaries _NoEdge.exe_ and _NoEdgeShortcuts.dll_ have been created, copy both binaries into any installation folder. Create a shortcut to _NoEdge.exe_ in the autostart folder.
 
+Keep in mind: Depending on your build tools, it can be necessary to install C++ runtime binaries as well. For the downloadable binaries, the _Microsoft Visual C++ Redistributable_ package version 1.40 will be necessary (if not installed previously).
+
 If you want to be able to manually activate or deaktivate the NoEdge hook, create additional shortcuts in your desktop folder, one shortcut to NoEdge.exe and one to the command _taskkill /f /im NoEdge.exe_. Select a meaningful icon from shell32.dll and select minimized window via the shortcut properties. To add the shortcuts to the start menu, use their context menu.
 
 ### Restrictions
