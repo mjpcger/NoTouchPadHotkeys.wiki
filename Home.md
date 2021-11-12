@@ -8,6 +8,8 @@ Two environment variables can be set:
 
 **NoEdgeTimeout**: Time in milliseconds that must be between pressing the WINDOWS key and the next key event to recognize manual hotkey combinations (default 100 milliseconds). Should be set to a smaller value if too often manual hotkey input will be ignored and to a higher value if touchpad-generated hotkey combinations (WINDOWS + A, WINDOWS + TAB, WINDOWS + DOWN) will not be filtered out in too many cases. 
 
+**NoEdgePriority**: Priority of NoEdge.exe whenever executed. Should be set to one of _realtime_, _high_, _abovenormal_, _normal_, _belownormal_ and _idle_. This value is not case sensitive. The default is _normal_.
+
 ### Build Process
 
 To build the program, use **VisualStudio**: Click on the project files and build the x64 release binaries. The binaries will be created in the sub-folder _x64\Release_.
