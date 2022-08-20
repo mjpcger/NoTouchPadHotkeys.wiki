@@ -1,4 +1,4 @@
-This small program, consisting of the two components _NoEdge.exe_ and _NoEdgeShortcuts.dll_ can be used to filter hotkey combinations created by "intelligent" touchpad devices. See the comments in the source files to learn how it works.
+This small program, consisting of the two components _NoEdge.exe_ and _NoEdgeShortcuts.dll_, can be used to filter hotkey combinations created by "intelligent" touchpad devices. See the comments in the source files to learn how it works.
 
 ### Configuration
 
@@ -24,4 +24,4 @@ If you want to be able to manually activate or deaktivate the NoEdge hook, creat
 
 ### Restrictions
 
-Even if this hook works in many situations, it does not work if an application has its own hooks that handle the keyboard shortcuts. For example, if the task manager, regedit or the device manager have the focus, the NoEdge hook is deactivated. Fortunately, the hook works with the desktop and with many programs, for example the Explorer, Settings, Firefox, Thunderbird, the Command prompt, Edge, Notepad and OpenOffice work without problems.
+Even if this hook works in many situations, it does not work if an application has its own hooks that handle the keyboard shortcuts. For example, if the task manager, regedit or the device manager have the focus, the NoEdge hook is deactivated. Fortunately, the hook works with the desktop and with many programs, for example, the Explorer, Settings, Firefox, Thunderbird, the Command prompt, Edge, Notepad and OpenOffice work without problems.
